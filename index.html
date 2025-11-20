@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Souvenirs — Boutons</title>
+  <style>
+    :root{--bg:#f7f8fb;--card:#ffffff;--accent:#1565c0;--accent-2:#1e88e5;--text:#0b2540}
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial}
+    body{background:linear-gradient(180deg,var(--bg),#eef4fb);display:flex;align-items:center;justify-content:center;padding:24px;color:var(--text)}
+    .container{width:100%;max-width:560px;background:var(--card);border-radius:16px;box-shadow:0 6px 20px rgba(13,40,75,0.08);padding:20px;}
+    h1{font-size:18px;margin:0 0 12px;text-align:center}
+    p.lead{margin:0 0 18px;text-align:center;color:#32506f;font-size:14px}
+    .buttons{display:grid;grid-template-columns:1fr;gap:12px}
+    a.btn{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;border-radius:12px;text-decoration:none;font-weight:600;font-size:16px;color:white}
+    .btn svg{width:20px;height:20px;flex-shrink:0;opacity:0.95}
+    .btn.s1{background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+    .btn.s2{background:linear-gradient(90deg,#f06292,#ec407a)}
+    .note{margin-top:14px;font-size:13px;color:#46657f;text-align:center}
+    .footer{margin-top:16px;text-align:center;font-size:12px;color:#7a99b3}
+    @media (min-width:720px){body{padding:40px}h1{font-size:20px}.container{padding:28px}}
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <h1>Souvenirs</h1>
+    <p class="lead">Appuie sur un bouton pour ouvrir le souvenir dans une nouvelle page.</p>
+    <div class="buttons">
+      <a class="btn s1" href="https://read.bookcreator.com/g6YHaLuw6wNEOc3S0UZTnekHlvB3/agFNvVN9SjCxyHBfDlNgCg" >
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M12 2v20M2 12h20" stroke="rgba(255,255,255,0.95)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        SOUVENIR N°1
+      </a>
+
+      <a class="btn s2" href="https://read.bookcreator.com/g6YHaLuw6wNEOc3S0UZTnekHlvB3/d-hKNfFhTbm0Q2p-9VsgcQ" >
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M3 12h18M12 3v18" stroke="rgba(255,255,255,0.95)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        SOUVENIR N°2
+      </a>
+    </div>
+
+    
+    <div class="footer">Fichier HTML prêt pour téléphone — modifiable si nécessaire.</div>
+  </div>
+</body>
+</html>
